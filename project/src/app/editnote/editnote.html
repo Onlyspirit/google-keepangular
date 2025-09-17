@@ -1,0 +1,11 @@
+<div class="parent">
+
+  <div class="edit-card">
+<div>
+  <input class="title fw-bold fs-3"  (input)="autoExpand()"  value="{{title}}" [(ngModel)] ="title"><hr>
+</div>
+   <div>
+     <textarea class="note fs-4" (input)="autoExpand()" [(ngModel)] = 'noteContent'>{{noteContent}}</textarea>
+    </div>
+  </div>
+</div>

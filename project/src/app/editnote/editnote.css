@@ -1,0 +1,28 @@
+.edit-card{
+width:500px;
+height: 150px;
+border-radius: 15px;
+background-color: #202124;
+border: 1px solid white;
+/* display: flex; */
+align-self: center;
+padding: 10px ;
+margin:auto;
+}
+.parent{
+  justify-items: center;
+  display: flex;
+    align-items: center;
+  /* border: 2px solid red; */
+  height:90vh;
+}
+.note:focus, title:focus{
+  outline:note;
+  border-color: transparent;
+}
+
+.title, .note{
+  background: none;
+  color: none;
+  border: none;
+}
